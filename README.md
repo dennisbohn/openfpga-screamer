@@ -10,6 +10,8 @@ work is done by dedicated hardware units: geometry, triangle setup, rasterizer, 
 audio mixer. The core reads the **unchanged original game files** from the SD card. No game
 data is part of this repository or of its releases.
 
+It is the sister project of [Screamer 2 for the Analogue Pocket](https://github.com/dennisbohn/openfpga-screamer2).
+
 <img src="docs/images/race-4x3.png" alt="A race on the Pocket: the start lights, a red car, the lap and position display" width="640" height="480">
 
 You can find a video of the core running on YouTube:
