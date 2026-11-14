@@ -104,6 +104,10 @@ tools/deploy.sh /i   # package and copy to the SD card at /i, with your game fil
 - [OpenScreamer](https://github.com/ItsDanik/openscreamer) (GPL-3.0): the reference for the
   game's logic and file formats
 - [VexRiscv](https://github.com/SpinalHDL/VexRiscv) (MIT): the CPU
+- [JTOPL](https://github.com/jotego/jtopl) by Jose Tejada (GPL-3.0): the FM chip (OPL2) that plays
+  the MIDI songs, with six corrections from the
+  [Hybrid MiSTer framework](https://github.com/ItsDanik/Hybrid_MiSTer) (GPL-3.0); see
+  `core/src/fpga/core/jtopl/README.md`
 - Analogue's [core template](https://github.com/open-fpga/core-template): `core/src/fpga/apf/`
   and the JSON templates in `core/`
 - [font8x8](https://github.com/dhepper/font8x8) (public domain): the firmware's test font
